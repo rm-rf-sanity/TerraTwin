@@ -39,12 +39,12 @@ Tarayıcı: <http://127.0.0.1:5173/>. Sitede gösterilen sonuçlar `site/analysi
 Python kurulu olmayan Windows makinelerde aynı işi PowerShell yapar (adres: <http://localhost:5173/>):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .claude\serve.ps1
+powershell -ExecutionPolicy Bypass -File scripts\serve.ps1
 ```
 
 ## Tasarım
 
-Site, `.claude/skills/taste-skill` tasarım kitiyle kuruldu: `assets/` kitin sayfanın kullandığı parçaları (sistem CSS/JS, hareket katmanı, hero, iki kaydırma anı ve hero penceresindeki `silk-folds` efekti), `site/page.css` sitenin kendi bileşenlerinin (atlas penceresi, ağırlık gezgini, analiz paneli, katalog, rehber) stilidir. `assets/` altındaki kit dosyaları elle düzenlenmez. Fotoğraf kaynakları `credits.html` sayfasındadır.
+Site, `taste-skill` tasarım kitiyle kuruldu: `assets/` kitin sayfanın kullandığı parçaları (sistem CSS/JS, hareket katmanı, hero, iki kaydırma anı ve hero penceresindeki `silk-folds` efekti), `site/page.css` sitenin kendi bileşenlerinin (atlas penceresi, ağırlık gezgini, analiz paneli, katalog, rehber) stilidir. `assets/` altındaki kit dosyaları elle düzenlenmez. Fotoğraf kaynakları `credits.html` sayfasındadır.
 
 ## Site rehberi (sohbet botu)
 

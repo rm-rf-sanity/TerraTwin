@@ -21,3 +21,6 @@ desktop.ini
 # taste-skill local tooling (portable Node, Chrome profiles, screenshots)
 .taste-skill/
 shots/
+
+# Claude Code local settings and skills (kept on each machine, never published)
+.claude/
